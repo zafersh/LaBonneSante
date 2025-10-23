@@ -1,13 +1,17 @@
 import React from 'react';
-import { View, Text } from 'react-native';
+import { View, Text, Image } from 'react-native';
 import { Product } from '../types';
 import styles from './ProductCard.styles';
 
-export default function ProductCard({ product }: { product: Product }) {
+type Props = {
+  product: Product;
+};
+
+export default function ProductCard({ product }: Props) {
   return (
     <View style={styles.card}>
-      <Text style={styles.title}>{product.title}</Text>
-      <Text>{product.description}</Text>
+      <Image source={{ uri: product.image }} style={styles.image} resizeMode="cover" />
+      <Text style={styles.title} numberOfLines={1}>{product.title}</Text>
       <Text style={styles.price}>${product.price.toFixed(2)}</Text>
     </View>
   );

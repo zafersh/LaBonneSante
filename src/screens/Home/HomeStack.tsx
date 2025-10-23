@@ -5,19 +5,19 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { DrawerActions, useNavigation } from '@react-navigation/native';
 import { Ionicons } from '@react-native-vector-icons/ionicons';
 import { TouchableOpacity } from 'react-native';
+import { Product } from '../../types';
 
-type HomeStackParamList = {
-  HomeMain: undefined;
-  ProductDetails: { id: string };
+export type HomeStackParamList = {
+  HomeProducts: undefined;
+  ProductDetails: { product: Product };
 };
 
 const Stack = createNativeStackNavigator<HomeStackParamList>();
 
-
 function HeaderMenuButton({ navigation }: { navigation: any }) {
   return (
     <TouchableOpacity onPress={() => navigation.dispatch(DrawerActions.openDrawer())} style={{ paddingHorizontal: 16 }}>
-      <Ionicons name="home" size={24} />
+      <Ionicons name="menu" size={24} />
     </TouchableOpacity>
   );
 }
@@ -29,14 +29,10 @@ function renderHeaderMenuButton(navigation: any) {
 export default function HomeStack() {
   const navigation = useNavigation();
 
-  const screenOptions = {
-    headerTitleAlign: 'center' as const,
-  };
-
   return (
-    <Stack.Navigator screenOptions={screenOptions}>
+    <Stack.Navigator screenOptions={{headerBackButtonDisplayMode: 'minimal',}}>
       <Stack.Screen
-        name="HomeMain"
+        name="HomeProducts"
         component={Home}
         options={{
           title: 'LaBonneSante',

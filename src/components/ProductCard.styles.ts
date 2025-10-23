@@ -2,18 +2,29 @@ import { StyleSheet } from 'react-native';
 
 export default StyleSheet.create({
   card: {
-    padding: 12,
-    marginBottom: 10,
-    borderRadius: 8,
+    width: 150,
+    marginRight: 12,
+    borderRadius: 12,
     backgroundColor: '#fff',
-    elevation: 2,
+    borderWidth: 1,
+    borderColor: '#e0e0e0',
+    elevation: 3,
+    padding: 10,
+  },
+  image: {
+    width: '100%',
+    height: 120,
+    borderRadius: 10,
   },
   title: {
-    fontSize: 16,
+    fontSize: 14,
     fontWeight: '600',
+    marginTop: 8,
+    color: '#333',
   },
   price: {
-    marginTop: 8,
-    fontWeight: '700',
+    fontSize: 13,
+    color: '#007AFF',
+    marginTop: 4,
   },
 });

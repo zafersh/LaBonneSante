@@ -1,0 +1,40 @@
+export const PRODUCTS = {
+  bestSellers: [
+    { id: '1', title: 'Running Shoes', price: 89.99, description: 'Lightweight, breathable sneakers', image: 'https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f' },
+    { id: '2', title: 'Classic Hoodie', price: 49.99, description: 'Soft cotton hoodie for everyday wear', image: 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246' },
+    { id: '3', title: 'Wireless Headphones', price: 129.99, description: 'Noise-cancelling Bluetooth headphones', image: 'https://images.unsplash.com/photo-1519741497674-611481863552' },
+    { id: '4', title: 'Smartwatch', price: 199.99, description: 'Track your health and notifications', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '5', title: 'Leather Backpack', price: 139.99, description: 'Stylish and durable travel bag', image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba' },
+    { id: '6', title: 'Sunglasses', price: 59.99, description: 'UV400 protection with modern design', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '7', title: 'Smart Water Bottle', price: 69.99, description: 'Tracks hydration and glows reminders', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '8', title: 'Bluetooth Speaker', price: 89.99, description: 'Portable speaker with deep bass', image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba' },
+    { id: '9', title: 'Casual Sneakers', price: 79.99, description: 'Versatile shoes for any occasion', image: 'https://images.unsplash.com/photo-1519741497674-611481863552' },
+    { id: '10', title: 'Denim Jacket', price: 89.99, description: 'Classic blue denim style', image: 'https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb' },
+  ],
+
+  stressRelief: [
+    { id: '11', title: 'Aromatherapy Candle', price: 24.99, description: 'Lavender & chamomile scent', image: 'https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb' },
+    { id: '12', title: 'Massage Oil', price: 29.99, description: 'Relaxing essential oil blend', image: 'https://images.unsplash.com/photo-1519741497674-611481863552' },
+    { id: '13', title: 'Herbal Tea Set', price: 34.99, description: 'Soothing chamomile & mint blend', image: 'https://images.unsplash.com/photo-1600959907703-125ba1374a12' },
+    { id: '14', title: 'Yoga Mat', price: 59.99, description: 'Eco-friendly non-slip mat', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '15', title: 'Weighted Blanket', price: 99.99, description: 'Improve sleep and relaxation', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '16', title: 'Diffuser', price: 39.99, description: 'Aromatherapy essential oil diffuser', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '17', title: 'Bath Salts', price: 19.99, description: 'Epsom salts with lavender oils', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '18', title: 'Meditation Cushion', price: 44.99, description: 'Comfortable support for long sits', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '19', title: 'Sleep Mask', price: 14.99, description: 'Soft silk eye cover for better sleep', image: 'https://images.unsplash.com/photo-1522336572468-97b06e8ef143' },
+    { id: '20', title: 'Stress Relief Balm', price: 22.99, description: 'Portable relaxation stick', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+  ],
+
+  skinRoutine: [
+    { id: '21', title: 'Face Cleanser', price: 19.99, description: 'Gentle foaming cleanser', image: 'https://images.unsplash.com/photo-1519741497674-611481863552' },
+    { id: '22', title: 'Moisturizing Cream', price: 39.99, description: 'Hydrating daily moisturizer', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '23', title: 'Vitamin C Serum', price: 49.99, description: 'Brightens and evens skin tone', image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba' },
+    { id: '24', title: 'Sunscreen SPF 50', price: 29.99, description: 'Broad-spectrum daily protection', image: 'https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f' },
+    { id: '25', title: 'Face Mask', price: 24.99, description: 'Clay mask for deep cleansing', image: 'https://placehold.co/600x400/cceecc/008800.png?text=Product+Image' },
+    { id: '26', title: 'Lip Balm', price: 9.99, description: 'Hydrating lip care', image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba' },
+    { id: '27', title: 'Toner', price: 22.99, description: 'Balances skin pH', image: 'https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb' },
+    { id: '28', title: 'Exfoliating Scrub', price: 27.99, description: 'Removes dead skin cells', image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba' },
+    { id: '29', title: 'Eye Cream', price: 34.99, description: 'Reduces dark circles', image: 'https://images.unsplash.com/photo-1600959907703-125ba1374a12' },
+    { id: '30', title: 'Body Lotion', price: 19.99, description: 'Smooth and soft skin all day', image: 'https://images.unsplash.com/photo-1522336572468-97b06e8ef143' },
+  ],
+};

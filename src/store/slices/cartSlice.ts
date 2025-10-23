@@ -20,10 +20,10 @@ const cartSlice = createSlice({
     removeFromCart(state, action: PayloadAction<string>) {
       state.items = state.items.filter(i => i.id !== action.payload);
     },
-    updateQuantity(state, action: PayloadAction<{ id: string; qty: number }>) {
-      const { id, qty } = action.payload;
+    updateQuantity(state, action: PayloadAction<{ id: string; quantity: number }>) {
+      const { id, quantity } = action.payload;
       const it = state.items.find(i => i.id === id);
-      if (it) it.quantity = qty;
+      if (it) it.quantity = quantity;
     },
     clearCart(state) {
       state.items = [];

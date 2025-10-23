@@ -10,7 +10,7 @@ export default function MainDrawer() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <Drawer.Navigator initialRouteName="HomeTabs">
-        <Drawer.Screen name="HomeTabs" component={BottomTabs} options={{ headerShown: false }} />
+        <Drawer.Screen name="DrawerHome"  component={BottomTabs} options={{ headerShown: false, drawerLabel: "Home" }} />
         <Drawer.Screen name="Checkout" component={Checkout} />
       </Drawer.Navigator>
     </GestureHandlerRootView>

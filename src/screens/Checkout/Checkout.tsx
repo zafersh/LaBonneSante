@@ -10,7 +10,7 @@ export default function Checkout({ navigation }: any) {
     <View style={styles.container}>
       <Text style={styles.title}>Checkout</Text>
       <Text>Items: {items.length}</Text>
-      <Button title="Place order" onPress={() => { navigation.navigate('Home') }} />
+      <Button title="Place order" onPress={() => { navigation.navigate('DrawerHome') }} />
     </View>
   );
 }
